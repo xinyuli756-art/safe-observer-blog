@@ -1,13 +1,13 @@
 {
     "version": "https://jsonfeed.org/version/1",
-    "title": "金融財報",
+    "title": "%sitename - 免費線上工具箱：圖片壓縮、PDF轉檔與生活計算機",
     "description": "",
     "home_page_url": "https://zzkny.com",
     "feed_url": "https://zzkny.com/feed.json",
     "user_comment": "",
     "icon": "https://zzkny.com/media/website/79c867be-677d-4089-b14b-9c32d26c8765-2.jfif",
     "author": {
-        "name": "防詐一條根"
+        "name": "小敏"
     },
     "items": [
     ]
